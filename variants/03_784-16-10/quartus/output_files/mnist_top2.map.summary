@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Aug 28 20:05:27 2026
+Quartus Prime Version : 18.0.0 Build 614 04/24/2018 SJ Lite Edition
+Revision Name : mnist_top2
+Top-level Entity Name : mnist_top2
+Family : Cyclone IV E
+Total logic elements : 552
+    Total combinational functions : 382
+    Dedicated logic registers : 329
+Total registers : 329
+Total pins : 15
+Total virtual pins : 0
+Total memory bits : 109,472
+Embedded Multiplier 9-bit elements : 1
+Total PLLs : 0

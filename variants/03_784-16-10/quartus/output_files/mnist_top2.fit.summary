@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Aug 28 20:05:39 2026
+Quartus Prime Version : 18.0.0 Build 614 04/24/2018 SJ Lite Edition
+Revision Name : mnist_top2
+Top-level Entity Name : mnist_top2
+Family : Cyclone IV E
+Device : EP4CE6E22C8
+Timing Models : Final
+Total logic elements : 468 / 6,272 ( 7 % )
+    Total combinational functions : 384 / 6,272 ( 6 % )
+    Dedicated logic registers : 329 / 6,272 ( 5 % )
+Total registers : 329
+Total pins : 15 / 92 ( 16 % )
+Total virtual pins : 0
+Total memory bits : 109,472 / 276,480 ( 40 % )
+Embedded Multiplier 9-bit elements : 1 / 30 ( 3 % )
+Total PLLs : 0 / 2 ( 0 % )

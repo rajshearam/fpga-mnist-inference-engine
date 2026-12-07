@@ -1,0 +1,41 @@
+{
+  "variant": "784-16-10",
+  "H": 16,
+  "top_entity": "mnist_top2",
+  "ACT_SHIFT": 3,
+  "ACC1_WIDTH": 20,
+  "ACC2_WIDTH": 20,
+  "acc_float": 0.9419,
+  "acc_int": 0.9407,
+  "quant_loss": 0.0011999999999999789,
+  "saturating_pct": 0.00625,
+  "cycles": 12809,
+  "latency_us": 256.18,
+  "m9k_predicted": 24,
+  "m9k_fits": true,
+  "multipliers": 1,
+  "m9k_breakdown": {
+    "W1": 13,
+    "b1": 1,
+    "W2": 1,
+    "b2": 1,
+    "images": 8
+  },
+  "board_images": 10,
+  "sim_images": 200,
+  "hyperparams": {
+    "epochs": 20,
+    "batch_size": 128,
+    "lr": 0.001,
+    "threshold": 0.5,
+    "seed": 0
+  },
+  "rtl_sha256": {
+    "rom_sync.v": "2a09aea7336d890b",
+    "infer_engine2.v": "889a420c65d93344",
+    "seg7_decoder.v": "f5092d70cbf22901",
+    "debounce.v": "fe1264b9adb7d205",
+    "mnist_top2.v": "85efd933d2000017",
+    "tb_mnist2.v": "55ef1e6c63fce513"
+  }
+}
