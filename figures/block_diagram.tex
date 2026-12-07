@@ -1,0 +1,33 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize,
+  box/.style={draw, rounded corners=1.5pt, minimum height=7mm, minimum width=24mm, align=center, inner sep=2pt},
+  sw/.style={box, fill=blue!8},
+  hw/.style={box, fill=orange!15},
+  ct/.style={box, fill=yellow!30},
+  ar/.style={-{Stealth[length=1.8mm]}, thick}]
+\node[sw] (mn) at (0,0) {MNIST\\60,000 / 10,000};
+\node[sw] (bi) at (3.0,0) {Binarize\\threshold 0.5};
+\node[sw] (tr) at (6.0,0) {Train (PyTorch)\\float32, Adam, 20 ep.};
+\node[sw] (qu) at (9.0,0) {Quantize\\int8 weights, int32 bias};
+\node[sw] (ex) at (12.0,0) {Export\\\texttt{.mem} files};
+\draw[ar] (mn)--(bi); \draw[ar] (bi)--(tr); \draw[ar] (tr)--(qu); \draw[ar] (qu)--(ex);
+\node[anchor=west, font=\scriptsize\itshape] at (-1.2,0.8) {Software (host PC, before synthesis)};
+\node[hw] (rom) at (0,-2.4) {ROMs (M9K)\\weights int8, biases,\\image 1 bit/pixel};
+\node[hw] (acc) at (3.0,-2.4) {Accumulate unit\\if $x_j$: acc $+=W$\\20-bit, no multiplier};
+\node[hw] (rel) at (6.0,-2.4) {ReLU, shift $s$,\\clamp 0..255\\(V2--V4)};
+\node[hw] (mac) at (9.0,-2.4) {Layer-2 MAC\\1 shared 8$\times$8\\multiplier (V2--V4)};
+\node[hw] (arg) at (12.0,-2.4) {Argmax\\running maximum};
+\node[hw] (seg) at (15.0,-2.4) {Seven-segment\\predicted digit};
+\draw[ar] (rom)--(acc); \draw[ar] (acc)--(rel); \draw[ar] (rel)--(mac); \draw[ar] (mac)--(arg); \draw[ar] (arg)--(seg);
+\draw[ar, dashed] (ex.south) -- ++(0,-0.65) -| (rom.north);
+\node[font=\scriptsize\itshape, anchor=west] at (0.4,-1.5) {Hardware (Cyclone IV, all data on chip)};
+\node[ct, minimum width=116mm] (fsm) at (4.5,-4.1) {Control FSM (12 states): addresses, enables, layer sequencing};
+\draw[ar] (fsm.north -| acc) -- (acc.south);
+\draw[ar] (fsm.north -| rel) -- (rel.south);
+\draw[ar] (fsm.north -| mac) -- (mac.south);
+\draw[ar] (fsm.north -| rom) -- (rom.south);
+\end{tikzpicture}
+\end{document}
