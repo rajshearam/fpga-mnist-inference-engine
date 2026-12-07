@@ -1,0 +1,17 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy
+      - name: Reproduce accuracy of all variants from the deployed ROM contents
+        run: python analysis/verify_integer_model.py
