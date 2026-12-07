@@ -1,0 +1,30 @@
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# MNIST training set is downloaded on demand (only the test set is committed)
+data/MNIST/raw/train-*
+data/MNIST/raw/*.gz
+data/MNIST/processed/
+
+# Quartus generated databases (reports and the .sof are committed)
+**/quartus/db/
+**/quartus/incremental_db/
+*.qws
+*.done
+*.jdi
+*.sld
+*.smsg
+
+# ModelSim
+work/
+transcript
+vsim.wlf
+*.vcd
+
+# OS / editor
+.DS_Store
+Thumbs.db

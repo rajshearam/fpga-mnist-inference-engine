@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "FPGA MNIST Inference Engine: a multiplier-free int8 neural network on a low-cost Cyclone IV"
+authors:
+  - family-names: "Shearam"
+    given-names: "Rajendra Raj"
+  - family-names: "Roy"
+    given-names: "Chinmoy"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/rajshearam/fpga-mnist-inference-engine"
+keywords:
+  - FPGA
+  - Verilog
+  - neural network inference
+  - MNIST
+  - quantization
+  - edge AI
