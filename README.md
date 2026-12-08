@@ -115,7 +115,7 @@ data/MNIST/raw/      the MNIST test set only (training set is downloaded on dema
 
 Rajendra Raj Shearam and Chinmoy Roy, supervised by Associate Professor Tuton Chandra Mallick, Department of Electrical and Electronics Engineering, Premier University, Chittagong, Bangladesh. Developed as the B.Sc. thesis for EEE-400 (Project/Thesis).
 
-Contact: [iamraj192021@gmail.com](mailto:iamraj192021@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajendra-raj-shearam-9b7379261/) · [GitHub](https://github.com/rajshearam)
+Contact: [LinkedIn](https://www.linkedin.com/in/rajendra-raj-shearam-9b7379261/) · [GitHub](https://github.com/rajshearam)
 
 ## License and data
 
